@@ -13,8 +13,8 @@ export const metadata: Metadata = {
 
 const HELPDESK = "https://helpdesk.vansales.ai";
 const STATUS = "https://status.vansales.ai";
-const PHONE = "(+66) 0 8925 2945";
-const PHONE_HREF = "tel:+6689252945";
+const PHONE = "064-714-4429";
+const PHONE_HREF = "tel:+66647144429";
 
 type Severity = { key: "critical" | "high" | "medium" | "low"; name: string; def: string; response: string; update: string; resolve: string; type: string; channel: string };
 
@@ -153,7 +153,9 @@ export default async function SupportPage() {
           {t.channels.map((c) => (
             <div key={c.h} className="flex flex-col rounded-xl border border-border bg-card p-5 text-card-foreground">
               <h2 className="text-lg font-semibold">{c.h}</h2>
-              <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">{c.p}</p>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
+                {c.p.split(PHONE).flatMap((part, i) => (i === 0 ? [part] : [<span key={i} className="whitespace-nowrap">{PHONE}</span>, part]))}
+              </p>
               <a
                 href={c.href}
                 {...(c.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
