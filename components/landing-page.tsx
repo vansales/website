@@ -186,7 +186,11 @@ const STR = {
       "Our team helps you set up and import your data",
       "Honest advice on the right fit — no pressure",
     ],
-    contactPhone: "Call us at (+66) 0 8925 2945 (Mon–Sat 9:00–18:00)",
+    contactPhones: [
+      { label: "Sales", num: "089-925-2945", href: "tel:+66899252945" },
+      { label: "Customer service", num: "064-714-4429", href: "tel:+66647144429" },
+    ],
+    contactHours: "Mon–Sat 9:00–18:00",
     contactLine: "Or add us on LINE — scan to chat",
     contactLineAlt: "Vansales LINE official account QR code",
     fName: "Full name",
@@ -367,7 +371,11 @@ const STR = {
       "มีทีมช่วยตั้งระบบและนำเข้าข้อมูลให้",
       "แนะนำตรงไปตรงมาว่าอะไรเหมาะ ไม่กดดัน",
     ],
-    contactPhone: "โทรเลย (+66) 0 8925 2945 (จ.–ส. 9:00–18:00)",
+    contactPhones: [
+      { label: "ฝ่ายขาย", num: "089-925-2945", href: "tel:+66899252945" },
+      { label: "ฝ่ายบริการลูกค้า", num: "064-714-4429", href: "tel:+66647144429" },
+    ],
+    contactHours: "จ.–ส. 9:00–18:00",
     contactLine: "หรือแอดไลน์เรา — สแกนเพื่อแชท",
     contactLineAlt: "QR code บัญชี LINE ทางการของ Vansales",
     fName: "ชื่อ–นามสกุล",
@@ -870,7 +878,14 @@ function LandingPage({ initialLang }: { initialLang: Lang }) {
                   <li key={x} className="flex items-start gap-3 text-sm"><span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary"><Check className="h-3 w-3" /></span>{x}</li>
                 ))}
               </ul>
-              <div className="mt-8 flex items-center gap-2 text-sm text-muted-foreground"><Phone className="h-4 w-4 text-primary" /> {t.contactPhone}</div>
+              <ul className="mt-8 space-y-2 text-sm text-muted-foreground">
+                {t.contactPhones.map((ph) => (
+                  <li key={ph.num} className="flex items-center gap-2">
+                    <Phone className="h-4 w-4 text-primary" /> {ph.label} <a href={ph.href} className="font-medium text-foreground hover:text-primary">{ph.num}</a>
+                  </li>
+                ))}
+                <li className="pl-6 text-xs">{t.contactHours}</li>
+              </ul>
               <div className="mt-6 flex items-center gap-4">
                 <div className="shrink-0 rounded-xl border bg-white p-2 shadow-sm">
                   <Image src="/marketing/line-qr.png" alt={t.contactLineAlt} width={112} height={112} className="h-28 w-28" />
