@@ -8,7 +8,7 @@ import { DeeplinkTester } from "@/components/deeplink-tester";
 
 export const metadata: Metadata = {
   title: "Deep link test",
-  description: "Build a vansales:// link that opens the Vansales app on a chosen page.",
+  description: "Build a vansales:// link with a partner app name and key that opens the Vansales app on a chosen page.",
   robots: { index: false, follow: false },
 };
 
@@ -16,12 +16,12 @@ const STR = {
   en: {
     back: "Developers",
     title: "Deep link test",
-    intro: "Build a vansales:// link that opens the Vansales app, optionally signing the salesperson in with a one-time code. Nothing you type is stored; it is sent only to the Vansales server you choose.",
+    intro: "Build a vansales:// link the way a partner app does: with the app name and key registered for the customer company in Vansales Ops. The Vansales app opens the page only when they match; the salesperson still signs in themselves. The link is built in this browser and nothing is sent.",
   },
   th: {
     back: "นักพัฒนา",
     title: "ทดสอบ Deep link",
-    intro: "สร้างลิงก์ vansales:// เพื่อเปิดแอป Vansales และเลือกให้พนักงานขายเข้าสู่ระบบด้วยรหัสแบบใช้ครั้งเดียวได้ ข้อมูลที่กรอกจะไม่ถูกบันทึก และส่งไปยังเซิร์ฟเวอร์ Vansales ที่เลือกเท่านั้น",
+    intro: "สร้างลิงก์ vansales:// แบบเดียวกับแอปพันธมิตร โดยใช้ชื่อแอปและ key ที่ลงทะเบียนให้บริษัทลูกค้าใน Vansales Ops แอป Vansales จะเปิดหน้าก็ต่อเมื่อชื่อแอปและ key ถูกต้อง และพนักงานขายยังต้องเข้าสู่ระบบเอง ลิงก์สร้างในเบราว์เซอร์นี้ ไม่มีการส่งข้อมูลออกไป",
   },
 } as const;
 
