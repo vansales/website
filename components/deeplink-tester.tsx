@@ -18,16 +18,21 @@ const STR = {
   en: {
     s1: "1. Partner app",
     app: "App name",
-    appP: "For example Zeen",
+    appP: "The app name registered with Vansales",
     key: "Key",
     keyP: "The key shown when the app was registered",
     keyHint: "The app and its key are registered for the customer company by the Vansales administrator.",
     s2: "2. Link",
     page: "Page to open",
     targets: { home: "Home", sales: "Sales", customers: "Customers" } as Record<Target, string>,
+    targetHints: {
+      home: "Opens the app's main page, where the user chooses a service such as Sales.",
+      sales: "Opens the main page of the Sales service.",
+      customers: "Opens the customers page: the customer list, or one customer's details when a customer code is given.",
+    } as Record<Target, string>,
     customerCode: "Customer code",
-    customerCodeP: "For example 1300602",
-    customerCodeHint: "Leave empty to open the customer list.",
+    customerCodeP: "For example CUS00001",
+    customerCodeHint: "Optional. Without a code, the app opens the customer list. With a code, it opens that customer's details; if the code is not found, the customer list opens instead.",
     make: "Create link",
     needApp: "Enter the app name and its key.",
     s3: "3. Result",
@@ -41,16 +46,21 @@ const STR = {
   th: {
     s1: "1. แอปพันธมิตร",
     app: "ชื่อแอป",
-    appP: "เช่น Zeen",
+    appP: "ชื่อแอปที่ลงทะเบียนกับ Vansales",
     key: "คีย์",
     keyP: "คีย์ที่แสดงตอนลงทะเบียนแอป",
     keyHint: "ผู้ดูแล Vansales เป็นผู้ลงทะเบียนชื่อแอปและคีย์ให้แก่บริษัทลูกค้า",
     s2: "2. ลิงก์ที่ต้องการ",
     page: "หน้าที่จะเปิด",
     targets: { home: "หน้าหลัก", sales: "ขาย", customers: "ลูกค้า" } as Record<Target, string>,
+    targetHints: {
+      home: "เปิดหน้าหลักของแอป ซึ่งผู้ใช้เลือกบริการที่ต้องการ เช่น งานขาย",
+      sales: "เปิดหน้าหลักของบริการงานขาย",
+      customers: "เปิดหน้าลูกค้า: รายการลูกค้า หรือหน้าข้อมูลลูกค้ารายเดียวเมื่อระบุรหัสลูกค้า",
+    } as Record<Target, string>,
     customerCode: "รหัสลูกค้า",
-    customerCodeP: "เช่น 1300602",
-    customerCodeHint: "เว้นว่างไว้เพื่อเปิดรายการลูกค้า",
+    customerCodeP: "เช่น CUS00001",
+    customerCodeHint: "ไม่บังคับ หากไม่ระบุรหัส แอปจะเปิดรายการลูกค้า หากระบุรหัส แอปจะเปิดหน้าข้อมูลของลูกค้ารายนั้น และหากไม่พบรหัสดังกล่าว แอปจะเปิดรายการลูกค้าแทน",
     make: "สร้างลิงก์",
     needApp: "โปรดกรอกชื่อแอปและคีย์",
     s3: "3. ผลลัพธ์",
@@ -127,11 +137,11 @@ export function DeeplinkTester({ lang }: { lang: Lang }) {
   }
 
   return (
-    <div className="mt-10 grid max-w-xl gap-4">
+    <div className="grid gap-4">
       <div className="space-y-4 rounded-2xl border bg-card p-5 shadow-sm">
         <h2 className="text-lg font-semibold">{t.s1}</h2>
         <Input label={t.app} value={app} onChange={(e) => setApp(e.target.value)} placeholder={t.appP} autoComplete="off" spellCheck={false} />
-        <Input label={t.key} hint={t.keyHint} value={key} onChange={(e) => setKey(e.target.value)} placeholder={t.keyP} autoComplete="off" spellCheck={false} className="font-mono" />
+        <Input label={t.key} hint={t.keyHint} value={key} onChange={(e) => setKey(e.target.value)} placeholder={t.keyP} autoComplete="off" spellCheck={false} className="font-mono placeholder:font-sans" />
       </div>
 
       <div className="space-y-4 rounded-2xl border bg-card p-5 shadow-sm">
@@ -145,6 +155,7 @@ export function DeeplinkTester({ lang }: { lang: Lang }) {
               </button>
             ))}
           </div>
+          <p className="text-xs text-muted-foreground">{t.targetHints[target]}</p>
         </div>
         {target === "customers" && (
           <Input label={t.customerCode} hint={t.customerCodeHint} value={customerCode} onChange={(e) => setCustomerCode(e.target.value)} placeholder={t.customerCodeP} autoComplete="off" spellCheck={false} />
