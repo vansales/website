@@ -4,10 +4,18 @@ import Image from "next/image";
 import { resolveLang } from "@/lib/server-lang";
 import { localized } from "@/lib/i18n";
 
-export const metadata: Metadata = {
-  title: "Resources",
-  description: "Articles and insights on sales and distribution from the Vansales team.",
+const META = {
+  en: { title: "Resources", description: "Articles and insights on sales and distribution from the Vansales team." },
+  th: { title: "แหล่งข้อมูล", description: "บทความและความรู้ด้านงานขายและการกระจายสินค้าจากทีม Vansales" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 import { listArticles, formatDate } from "@/lib/articles";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";

@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
-export const metadata: Metadata = {
-  title: "Multi-branch & network",
-  description:
-    "One platform for your whole distribution network — from a single shop to a multi-company group with branches and sub-distributors.",
+const META = {
+  en: { title: "Multi-branch & network", description: "One platform for your whole distribution network — from a single shop to a multi-company group with branches and sub-distributors." },
+  th: { title: "หลายสาขาและเครือข่าย", description: "แพลตฟอร์มเดียวสำหรับเครือข่ายการกระจายสินค้าทั้งหมด ตั้งแต่ร้านเดียวไปจนถึงกลุ่มบริษัทที่มีหลายสาขาและตัวแทนจำหน่าย" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 
 import {
   Network,

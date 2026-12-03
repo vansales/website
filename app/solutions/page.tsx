@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
-export const metadata: Metadata = {
-  title: "Solutions",
-  description:
-    "Vansales adapts to how your industry sells and distributes — FMCG, food & beverage, pharma, retail & wholesale, brand owners, and automotive parts.",
+const META = {
+  en: { title: "Solutions", description: "Vansales adapts to how your industry sells and distributes — FMCG, food & beverage, pharma, retail & wholesale, brand owners, and automotive parts." },
+  th: { title: "โซลูชัน", description: "Vansales ปรับตามวิธีขายและกระจายสินค้าของแต่ละอุตสาหกรรม ทั้ง FMCG อาหารและเครื่องดื่ม ยา ค้าปลีกและค้าส่ง เจ้าของแบรนด์ และอะไหล่ยานยนต์" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 
 import {
   ShoppingBasket,

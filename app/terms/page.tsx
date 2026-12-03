@@ -3,10 +3,18 @@ import Link from "next/link";
 import { resolveLang } from "@/lib/server-lang";
 import { localized } from "@/lib/i18n";
 
-export const metadata: Metadata = {
-  title: "Terms of Use",
-  description: "The terms that govern your use of the Vansales website and service.",
+const META = {
+  en: { title: "Terms of Use", description: "The terms that govern your use of the Vansales website and service." },
+  th: { title: "ข้อกำหนดการใช้งาน", description: "ข้อกำหนดในการใช้งานเว็บไซต์และบริการ Vansales" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 

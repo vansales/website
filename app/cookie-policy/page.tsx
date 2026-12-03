@@ -2,10 +2,18 @@ import type { Metadata } from "next";
 import { resolveLang } from "@/lib/server-lang";
 import { SiteHeader } from "@/components/site-header";
 
-export const metadata: Metadata = {
-  title: "Cookie Policy",
-  description: "How Vansales uses cookies — just one functional cookie for language, no tracking.",
+const META = {
+  en: { title: "Cookie Policy", description: "How Vansales uses cookies — just one functional cookie for language, no tracking." },
+  th: { title: "นโยบายคุกกี้", description: "Vansales ใช้คุกกี้อย่างไร: ใช้คุกกี้เพียงตัวเดียวเพื่อจดจำภาษา ไม่มีการติดตาม" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 import { SiteFooter } from "@/components/site-footer";
 
 const STR = {

@@ -6,10 +6,18 @@ import { localized } from "@/lib/i18n";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
-export const metadata: Metadata = {
-  title: "Support & SLA",
-  description: "How to get help with Vansales: helpdesk, hotline and LINE, system status, support hours, and our response and resolution times by severity.",
+const META = {
+  en: { title: "Support & SLA", description: "How to get help with Vansales: helpdesk, hotline and LINE, system status, support hours, and our response and resolution times by severity." },
+  th: { title: "ช่วยเหลือและ SLA", description: "วิธีขอความช่วยเหลือจาก Vansales: Helpdesk สายด่วน และ LINE สถานะระบบ เวลาให้บริการ และระยะเวลาตอบกลับและแก้ไขตามระดับความรุนแรง" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 
 const HELPDESK = "https://helpdesk.vansales.ai";
 const STATUS = "https://status.vansales.ai";

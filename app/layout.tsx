@@ -29,18 +29,33 @@ const display = Anuphan({
 /** Site-wide metadata. `alternates` (canonical + hreflang) is computed per
  * request from the active locale + path, so every page that doesn't set its
  * own alternates is covered. English is canonical at the root; Thai at /th. */
+const SITE_META = {
+  en: {
+    title: "Vansales — Sales & distribution platform",
+    description: "All-in-one sales & delivery management that helps teams across Thailand and Southeast Asia work faster and more accurately.",
+    ogDescription: "Manage orders, customers, stock, delivery routes and sales reports in real time — built for field sales and distribution teams.",
+    twitterDescription: "Manage orders, customers, stock, delivery routes and sales reports in real time.",
+  },
+  th: {
+    title: "Vansales — ระบบบริหารงานขายและกระจายสินค้า",
+    description: "ระบบจัดการงานขายและการจัดส่งครบวงจร ช่วยให้ทีมทั่วไทยและเอเชียตะวันออกเฉียงใต้ทำงานได้เร็วและแม่นยำขึ้น",
+    ogDescription: "บริหารออเดอร์ ลูกค้า สต๊อก เส้นทางจัดส่ง และรายงานยอดขายแบบเรียลไทม์ สร้างมาเพื่อทีมขายภาคสนามและทีมกระจายสินค้า",
+    twitterDescription: "บริหารออเดอร์ ลูกค้า สต๊อก เส้นทางจัดส่ง และรายงานยอดขายแบบเรียลไทม์",
+  },
+} as const;
+
 export async function generateMetadata(): Promise<Metadata> {
   const lang = await resolveLang();
   const path = await currentPath();
   const canonical = lang === "th" ? localized(path, "th") : path;
+  const t = SITE_META[lang];
   return {
     metadataBase: new URL("https://vansales.ai"),
     title: {
-      default: "Vansales — Sales & distribution platform",
+      default: t.title,
       template: "%s — Vansales",
     },
-    description:
-      "All-in-one sales & delivery management that helps teams across Thailand and Southeast Asia work faster and more accurately.",
+    description: t.description,
     applicationName: "Vansales",
     alternates: {
       canonical,
@@ -53,16 +68,14 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       siteName: "Vansales",
-      title: "Vansales — Sales & distribution platform",
-      description:
-        "Manage orders, customers, stock, delivery routes and sales reports in real time — built for field sales and distribution teams.",
+      title: t.title,
+      description: t.ogDescription,
       url: canonical,
     },
     twitter: {
       card: "summary_large_image",
-      title: "Vansales — Sales & distribution platform",
-      description:
-        "Manage orders, customers, stock, delivery routes and sales reports in real time.",
+      title: t.title,
+      description: t.twitterDescription,
     },
   };
 }
