@@ -37,10 +37,6 @@ const STR = {
     copyFailed: "Could not copy",
     expect: "Expected in the app: the page opens (sign in first if the app is signed out).",
     scan: "Scan the QR code with the camera of a phone that has the Vansales app.",
-    s4: "4. Links that must be refused",
-    s4Hint: "Expected in the app: nothing opens and a message says the link is not allowed. Needs the app version that checks partner apps.",
-    noApp: "Without an app and key",
-    badKey: "With a wrong key",
   },
   th: {
     s1: "1. แอปพันธมิตร",
@@ -64,10 +60,6 @@ const STR = {
     copyFailed: "คัดลอกไม่สำเร็จ",
     expect: "ผลที่ควรเห็นในแอป: เปิดหน้าที่เลือก (หากยังไม่ได้เข้าสู่ระบบ จะแสดงหน้าเข้าสู่ระบบก่อน)",
     scan: "สแกน QR ด้วยกล้องโทรศัพท์ที่ติดตั้งแอป Vansales",
-    s4: "4. ลิงก์ที่แอปต้องปฏิเสธ",
-    s4Hint: "ผลที่ควรเห็นในแอป: ไม่เปิดหน้าใด และแสดงข้อความว่าลิงก์ไม่ได้รับอนุญาต ใช้ได้กับแอปเวอร์ชันที่ตรวจแอปพันธมิตร",
-    noApp: "ไม่มีชื่อแอปและ key",
-    badKey: "key ไม่ถูกต้อง",
   },
 };
 
@@ -75,9 +67,6 @@ type QrLib = (type: number, level: string) => { addData(s: string): void; make()
 
 const seg = (on: boolean) =>
   `flex-1 rounded-lg border px-3 py-2.5 text-sm transition ${on ? "border-primary bg-primary/10 font-semibold text-primary" : "bg-background text-foreground hover:bg-muted"}`;
-
-/** A key that cannot match: the first character changed. */
-const wrongKey = (k: string) => (k ? (k[0] === "0" ? "1" : "0") + k.slice(1) : "0000");
 
 export function DeeplinkTester({ lang }: { lang: Lang }) {
   const t = STR[lang];
@@ -184,12 +173,6 @@ export function DeeplinkTester({ lang }: { lang: Lang }) {
         </div>
       )}
 
-      <div className="space-y-3 rounded-2xl border bg-card p-5 shadow-sm">
-        <h2 className="text-lg font-semibold">{t.s4}</h2>
-        <p className="text-sm text-muted-foreground">{t.s4Hint}</p>
-        <a href={linkFor(false)} className="block rounded-lg border px-4 py-3 text-center text-sm font-medium hover:bg-muted">{t.noApp}</a>
-        <a href={linkFor(true, wrongKey(key.trim()))} className="block rounded-lg border px-4 py-3 text-center text-sm font-medium hover:bg-muted">{t.badKey}</a>
-      </div>
     </div>
   );
 }
