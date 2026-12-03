@@ -38,7 +38,10 @@ export default async function DeeplinkTestPage() {
         <Link href={localized("/developer", lang)} className="text-sm font-medium text-muted-foreground transition hover:text-foreground">
           ← {t.back}
         </Link>
-        <h1 className="mt-6 text-3xl font-bold leading-tight tracking-tight sm:text-[2.5rem]">{t.title}</h1>
+        <div className="mt-6 flex items-center gap-2 text-xs text-muted-foreground">
+          <span className="rounded-full bg-primary/10 px-2 py-0.5 font-medium text-primary">{t.back}</span>
+        </div>
+        <h1 className="mt-3 text-3xl font-bold leading-tight tracking-tight sm:text-[2.5rem]">{t.title}</h1>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">{t.intro}</p>
         <div className="mt-10">
           <DeeplinkTester lang={lang} />
