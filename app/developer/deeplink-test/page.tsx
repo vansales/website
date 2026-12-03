@@ -34,11 +34,20 @@ export default async function DeeplinkTestPage() {
     <div className="bg-background text-foreground antialiased">
       <SiteHeader lang={lang} />
 
-      <section className="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-20">
-        <Link href={localized("/developer", lang)} className="inline-block rounded-full bg-accent px-3 py-1 text-xs font-medium text-accent-foreground hover:opacity-90">{t.back}</Link>
-        <h1 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">{t.title}</h1>
-        <p className="mt-4 max-w-2xl text-lg text-muted-foreground">{t.intro}</p>
+      <section className="relative overflow-hidden bg-[#1765B3] text-white">
+        <div className="pointer-events-none absolute inset-0 -z-10" style={{ background: "radial-gradient(ellipse at top, #3f8ae0, #0f4f93 70%)" }} />
+        <div className="mx-auto max-w-3xl px-4 py-16 text-center sm:px-6 lg:py-20">
+          <Link href={localized("/developer", lang)} className="mb-5 inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-medium hover:bg-white/25">{t.back}</Link>
+          <h1 className="text-[2rem] font-bold leading-[1.15] tracking-tight sm:text-[2.6rem]">{t.title}</h1>
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/75">{t.intro}</p>
+        </div>
+      </section>
+
+      <section className="px-4 py-16 sm:px-6 sm:py-20">
         <DeeplinkTester lang={lang} />
+      </section>
+
+      <section className="bg-muted/30 px-4 py-16 sm:px-6 sm:py-20">
         <DeeplinkGuide lang={lang} />
       </section>
 

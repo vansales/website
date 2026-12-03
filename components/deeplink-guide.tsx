@@ -114,8 +114,8 @@ function wrapLink(link: string) {
 export function DeeplinkGuide({ lang }: { lang: Lang }) {
   const t = STR[lang];
   return (
-    <div className="mt-12 max-w-3xl space-y-4">
-      <h2 className="text-2xl font-bold tracking-tight">{t.title}</h2>
+    <div className="mx-auto max-w-3xl space-y-4">
+      <h2 className="mb-6 text-center text-2xl font-semibold tracking-tight sm:text-3xl">{t.title}</h2>
 
       <div className={card}>
         <h3 className="text-lg font-semibold">{t.s1}</h3>

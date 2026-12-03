@@ -137,7 +137,7 @@ export function DeeplinkTester({ lang }: { lang: Lang }) {
   }
 
   return (
-    <div className="mt-10 grid max-w-xl gap-4">
+    <div className="mx-auto grid max-w-2xl gap-4">
       <div className="space-y-4 rounded-2xl border bg-card p-5 shadow-sm">
         <h2 className="text-lg font-semibold">{t.s1}</h2>
         <Input label={t.app} value={app} onChange={(e) => setApp(e.target.value)} placeholder={t.appP} autoComplete="off" spellCheck={false} />
