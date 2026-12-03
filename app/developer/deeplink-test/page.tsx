@@ -34,19 +34,19 @@ export default async function DeeplinkTestPage() {
     <div className="bg-background text-foreground antialiased">
       <SiteHeader lang={lang} />
 
-      <section className="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-20">
-        <div className="text-center">
-          <Link href={localized("/developer", lang)} className="inline-block rounded-full bg-accent px-3 py-1 text-xs font-medium text-accent-foreground hover:opacity-90">{t.back}</Link>
-          <h1 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">{t.title}</h1>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">{t.intro}</p>
-        </div>
+      <article className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
+        <Link href={localized("/developer", lang)} className="text-sm font-medium text-muted-foreground transition hover:text-foreground">
+          ← {t.back}
+        </Link>
+        <h1 className="mt-6 text-3xl font-bold leading-tight tracking-tight sm:text-[2.5rem]">{t.title}</h1>
+        <p className="mt-4 text-lg leading-relaxed text-muted-foreground">{t.intro}</p>
         <div className="mt-10">
           <DeeplinkTester lang={lang} />
         </div>
-        <div className="mt-12">
+        <div className="mt-14">
           <DeeplinkGuide lang={lang} />
         </div>
-      </section>
+      </article>
 
       <SiteFooter lang={lang} />
     </div>

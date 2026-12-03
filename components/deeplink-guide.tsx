@@ -96,7 +96,7 @@ const STR = {
   },
 } as const;
 
-const card = "space-y-3 rounded-2xl border bg-card p-5 shadow-sm";
+const card = "space-y-3";
 const th = "border-b bg-muted px-3 py-2 text-left text-xs font-semibold";
 const td = "border-b px-3 py-2 align-top text-sm";
 const code = "rounded bg-muted px-1.5 py-0.5 font-mono text-xs";
@@ -114,16 +114,16 @@ function wrapLink(link: string) {
 export function DeeplinkGuide({ lang }: { lang: Lang }) {
   const t = STR[lang];
   return (
-    <div className="mx-auto max-w-3xl space-y-4">
+    <div className="space-y-10 border-t pt-12">
       <h2 className="text-2xl font-bold tracking-tight">{t.title}</h2>
 
       <div className={card}>
-        <h3 className="text-lg font-semibold">{t.s1}</h3>
+        <h3 className="text-lg font-semibold tracking-tight">{t.s1}</h3>
         <ul className="list-disc space-y-1.5 pl-5 text-sm text-muted-foreground">{t.s1p.map((x) => <li key={x}>{x}</li>)}</ul>
       </div>
 
       <div className={card}>
-        <h3 className="text-lg font-semibold">{t.s2}</h3>
+        <h3 className="text-lg font-semibold tracking-tight">{t.s2}</h3>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[560px] border-collapse">
             <thead><tr>{t.cols.map((c) => <th key={c} className={th}>{c}</th>)}</tr></thead>
@@ -141,7 +141,7 @@ export function DeeplinkGuide({ lang }: { lang: Lang }) {
       </div>
 
       <div className={card}>
-        <h3 className="text-lg font-semibold">{t.s3}</h3>
+        <h3 className="text-lg font-semibold tracking-tight">{t.s3}</h3>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[480px] border-collapse">
             <thead><tr>{t.cols3.map((c) => <th key={c} className={th}>{c}</th>)}</tr></thead>
@@ -151,7 +151,7 @@ export function DeeplinkGuide({ lang }: { lang: Lang }) {
       </div>
 
       <div className={card}>
-        <h3 className="text-lg font-semibold">{t.s4}</h3>
+        <h3 className="text-lg font-semibold tracking-tight">{t.s4}</h3>
         {t.open.map(([h, c, n]) => (
           <div key={h} className="space-y-1">
             <p className="text-sm font-medium">{h}</p>
@@ -162,7 +162,7 @@ export function DeeplinkGuide({ lang }: { lang: Lang }) {
       </div>
 
       <div className={card}>
-        <h3 className="text-lg font-semibold">{t.s5}</h3>
+        <h3 className="text-lg font-semibold tracking-tight">{t.s5}</h3>
         <ul className="list-disc space-y-1.5 pl-5 text-sm text-muted-foreground">{t.s5p.map((x) => <li key={x}>{x}</li>)}</ul>
       </div>
     </div>

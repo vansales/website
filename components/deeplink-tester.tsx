@@ -137,15 +137,15 @@ export function DeeplinkTester({ lang }: { lang: Lang }) {
   }
 
   return (
-    <div className="mx-auto grid max-w-2xl gap-4">
-      <div className="space-y-4 rounded-2xl border bg-card p-5 shadow-sm">
-        <h2 className="text-lg font-semibold">{t.s1}</h2>
+    <div className="space-y-10">
+      <div className="space-y-4">
+        <h2 className="text-xl font-semibold tracking-tight">{t.s1}</h2>
         <Input label={t.app} value={app} onChange={(e) => setApp(e.target.value)} placeholder={t.appP} autoComplete="off" spellCheck={false} />
         <Input label={t.key} hint={t.keyHint} value={key} onChange={(e) => setKey(e.target.value)} placeholder={t.keyP} autoComplete="off" spellCheck={false} className="font-mono placeholder:font-sans" />
       </div>
 
-      <div className="space-y-4 rounded-2xl border bg-card p-5 shadow-sm">
-        <h2 className="text-lg font-semibold">{t.s2}</h2>
+      <div className="space-y-4">
+        <h2 className="text-xl font-semibold tracking-tight">{t.s2}</h2>
         <div className="space-y-1.5">
           <span className="text-sm font-medium leading-none">{t.page}</span>
           <div className="flex gap-2" role="radiogroup" aria-label={t.page}>
@@ -169,8 +169,8 @@ export function DeeplinkTester({ lang }: { lang: Lang }) {
       </div>
 
       {link && (
-        <div ref={resultRef} className="space-y-4 rounded-2xl border bg-card p-5 shadow-sm">
-          <h2 className="text-lg font-semibold">{t.s3}</h2>
+        <div ref={resultRef} className="space-y-4">
+          <h2 className="text-xl font-semibold tracking-tight">{t.s3}</h2>
           <div className="break-all rounded-lg bg-muted px-3 py-2.5 font-mono text-xs">{link}</div>
           <a href={link} className="block rounded-xl bg-primary px-4 py-4 text-center text-lg font-semibold text-primary-foreground hover:opacity-90">{t.open}</a>
           <Button type="button" variant="outline" onClick={copy}>{copyLabel}</Button>
