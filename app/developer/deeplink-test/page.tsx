@@ -5,6 +5,7 @@ import { localized } from "@/lib/i18n";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { DeeplinkTester } from "@/components/deeplink-tester";
+import { DeeplinkGuide } from "@/components/deeplink-guide";
 
 export const metadata: Metadata = {
   title: "Deep link test",
@@ -38,6 +39,7 @@ export default async function DeeplinkTestPage() {
         <h1 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">{t.title}</h1>
         <p className="mt-4 max-w-2xl text-lg text-muted-foreground">{t.intro}</p>
         <DeeplinkTester lang={lang} />
+        <DeeplinkGuide lang={lang} />
       </section>
 
       <SiteFooter lang={lang} />
