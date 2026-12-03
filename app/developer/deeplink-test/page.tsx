@@ -16,12 +16,12 @@ const STR = {
   en: {
     back: "Developers",
     title: "Deep link test",
-    intro: "Build a vansales:// link the way a partner app does: with the app name and key registered for the customer company in Vansales Ops. The Vansales app opens the page only when they match; the salesperson still signs in themselves. The link is built in this browser and nothing is sent.",
+    intro: "Build a vansales:// link the way a partner app does: with the app name and key the Vansales administrator registered for the customer company. The Vansales app opens the page only when they match; the salesperson still signs in themselves. The link is built in this browser and nothing is sent.",
   },
   th: {
     back: "นักพัฒนา",
     title: "ทดสอบ Deep link",
-    intro: "สร้างลิงก์ vansales:// แบบเดียวกับแอปพันธมิตร โดยใช้ชื่อแอปและ key ที่ลงทะเบียนให้บริษัทลูกค้าใน Vansales Ops แอป Vansales จะเปิดหน้าก็ต่อเมื่อชื่อแอปและ key ถูกต้อง และพนักงานขายยังต้องเข้าสู่ระบบเอง ลิงก์สร้างในเบราว์เซอร์นี้ ไม่มีการส่งข้อมูลออกไป",
+    intro: "สร้างลิงก์ vansales:// แบบเดียวกับแอปพันธมิตร โดยใช้ชื่อแอปและคีย์ที่ผู้ดูแล Vansales ลงทะเบียนให้บริษัทลูกค้า แอป Vansales จะเปิดหน้าก็ต่อเมื่อชื่อแอปและคีย์ถูกต้อง และพนักงานขายยังต้องเข้าสู่ระบบเอง ลิงก์สร้างในเบราว์เซอร์นี้ ไม่มีการส่งข้อมูลออกไป",
   },
 } as const;
 
