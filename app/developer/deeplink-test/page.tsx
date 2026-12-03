@@ -7,22 +7,30 @@ import { SiteFooter } from "@/components/site-footer";
 import { DeeplinkTester } from "@/components/deeplink-tester";
 import { DeeplinkGuide } from "@/components/deeplink-guide";
 
-export const metadata: Metadata = {
-  title: "Deep link test",
-  description: "Build a vansales:// link with a partner app name and key that opens the Vansales app on a chosen page.",
-  robots: { index: false, follow: false },
+const META = {
+  en: { title: "Deep link test", description: "Build a vansales:// link with a partner app name and key that opens the Vansales app on a chosen page." },
+  th: { title: "ทดสอบ Deep link", description: "สร้างลิงก์ vansales:// ด้วยชื่อแอปและคีย์ของแอปพันธมิตร เพื่อเปิดแอป Vansales ที่หน้าที่กำหนด" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+    robots: { index: false, follow: false },
+  };
+}
 
 const STR = {
   en: {
     back: "Developers",
     title: "Deep link test",
-    intro: "Build a vansales:// link the way a partner app does: with the app name and key the Vansales administrator registered for the customer company. The Vansales app opens the page only when they match; the salesperson still signs in themselves. The link is built in this browser and nothing is sent.",
+    intro: "Build a vansales:// link to test opening the Vansales app from a partner app, using the app name and key the Vansales team registered for the customer company. The app opens the chosen page only when the app name and key are correct, and the salesperson still signs in themselves. The link is built in this browser and nothing is sent.",
   },
   th: {
     back: "นักพัฒนา",
     title: "ทดสอบ Deep link",
-    intro: "สร้างลิงก์ vansales:// แบบเดียวกับแอปพันธมิตร โดยใช้ชื่อแอปและคีย์ที่ผู้ดูแล Vansales ลงทะเบียนให้บริษัทลูกค้า แอป Vansales จะเปิดหน้าก็ต่อเมื่อชื่อแอปและคีย์ถูกต้อง และพนักงานขายยังต้องเข้าสู่ระบบเอง ลิงก์สร้างในเบราว์เซอร์นี้ ไม่มีการส่งข้อมูลออกไป",
+    intro: "สร้างลิงก์ vansales:// เพื่อทดสอบการเปิดแอป Vansales จากแอปพันธมิตร โดยใช้ชื่อแอปและคีย์ที่ทีม Vansales ลงทะเบียนให้บริษัทลูกค้า แอปจะเปิดหน้าที่ระบุเมื่อชื่อแอปและคีย์ถูกต้องเท่านั้น และพนักงานขายยังต้องเข้าสู่ระบบด้วยตนเอง ลิงก์สร้างขึ้นภายในเบราว์เซอร์นี้และไม่มีการส่งข้อมูลออกไป",
   },
 } as const;
 
@@ -42,7 +50,7 @@ export default async function DeeplinkTestPage() {
           <span className="rounded-full bg-primary/10 px-2 py-0.5 font-medium text-primary">{t.back}</span>
         </div>
         <h1 className="mt-3 text-3xl font-bold leading-tight tracking-tight sm:text-[2.5rem]">{t.title}</h1>
-        <p className="mt-4 text-lg leading-relaxed text-muted-foreground">{t.intro}</p>
+        <p className="mt-4 text-lg leading-relaxed text-muted-foreground [text-wrap:pretty]">{t.intro}</p>
         <div className="mt-10">
           <DeeplinkTester lang={lang} />
         </div>

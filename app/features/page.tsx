@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Features",
-  description:
-    "Orders, customers, stock, routes, payments, delivery and reports — everything your sales and distribution team needs, in one place.",
+const META = {
+  en: { title: "Features", description: "Orders, customers, stock, routes, payments, delivery and reports — everything your sales and distribution team needs, in one place." },
+  th: { title: "ฟีเจอร์", description: "ออเดอร์ ลูกค้า สต๊อก เส้นทาง การชำระเงิน การจัดส่ง และรายงาน ครบทุกอย่างที่ทีมขายและกระจายสินค้าต้องการในที่เดียว" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 
 import {
   ShoppingCart,

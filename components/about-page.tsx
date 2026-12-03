@@ -25,7 +25,6 @@ import {
   Quote,
 } from "lucide-react";
 import {
-  Logo,
   Button,
   Badge,
   FeatureCard,
@@ -222,7 +221,7 @@ function CompanyPage({ initialLang }: { initialLang: Lang }) {
   const [ht1, ht2] = t.heroTitle.split("\n");
 
   return (
-    <div className="bg-background text-foreground antialiased">
+    <div className="overflow-x-clip bg-background text-foreground antialiased">
       <div className="bg-primary px-4 py-2 text-center text-xs font-medium text-primary-foreground">
         {t.announce} · <Link href={localized("/features/multi-branch", lang)} className="underline underline-offset-2">{t.learnMore}</Link>
       </div>
@@ -230,7 +229,7 @@ function CompanyPage({ initialLang }: { initialLang: Lang }) {
       <header className="sticky top-0 z-40 border-b border-white/15 bg-[#1763ad]/85 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
           <Link href={localized("/", lang)} aria-label="Vansales home" className="shrink-0">
-            <Logo height={30} icon="square" color="#ffffff" />
+            <img src="/brand/vansales-wordmark-white.svg" alt="Vansales" className="h-10 w-auto" />
           </Link>
           <DesktopNav items={navItems(lang)} />
           <div className="flex items-center gap-3">

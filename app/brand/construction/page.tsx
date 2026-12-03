@@ -5,11 +5,18 @@ import { localized } from "@/lib/i18n";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
-export const metadata: Metadata = {
-  title: "Logo construction",
-  description:
-    "The geometry behind the Vansales V mark — an equilateral triangle with a slot parallel to the right edge. Angles, ratios and measurements.",
+const META = {
+  en: { title: "Logo construction", description: "The geometry behind the Vansales V mark — an equilateral triangle with a slot parallel to the right edge. Angles, ratios and measurements." },
+  th: { title: "โครงสร้างโลโก้", description: "เรขาคณิตเบื้องหลังสัญลักษณ์ V ของ Vansales: สามเหลี่ยมด้านเท่าที่มีช่องขนานกับด้านขวา พร้อมมุม สัดส่วน และขนาด" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 
 /* ---- Exact geometry (side = 100, downward equilateral triangle) ---- */
 type P = [number, number];

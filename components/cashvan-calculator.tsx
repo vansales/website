@@ -171,7 +171,7 @@ export function CashvanCalculator({ lang }: { lang: Lang }) {
   const fw = (n: number) => (r.plannedCalls > 0 ? Math.max(4, (n / r.plannedCalls) * 100) : 0);
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[1fr_minmax(320px,380px)]">
+    <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(320px,380px)] [&>*]:min-w-0">
       {/* ---------- Inputs ---------- */}
       <div className="space-y-6">
         {/* Costs */}
@@ -190,12 +190,12 @@ export function CashvanCalculator({ lang }: { lang: Lang }) {
         <Card>
           <CardTitle>{t.basketTitle}</CardTitle>
           <div className="space-y-2">
-            <div className="grid grid-cols-[1fr_72px_64px_56px_28px] gap-2 px-1 text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
+            <div className="grid grid-cols-[minmax(0,1fr)_72px_64px_56px_28px] gap-2 px-1 text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
               <span>{t.colProduct}</span><span className="text-right">{t.colSrp}</span><span className="text-right">{t.colGp}</span><span className="text-right">{t.colUnits}</span><span />
             </div>
             {products.map((p, i) => (
-              <div key={i} className="grid grid-cols-[1fr_72px_64px_56px_28px] items-center gap-2">
-                <input value={p.name} onChange={(e) => setProduct(i, { name: e.target.value })} className="h-9 rounded-lg border bg-background px-2.5 text-sm outline-none focus:border-primary" />
+              <div key={i} className="grid grid-cols-[minmax(0,1fr)_72px_64px_56px_28px] items-center gap-2">
+                <input value={p.name} onChange={(e) => setProduct(i, { name: e.target.value })} className="h-9 w-full min-w-0 rounded-lg border bg-background px-2.5 text-sm outline-none focus:border-primary" />
                 <Cell value={p.srp} onChange={(v) => setProduct(i, { srp: v })} />
                 <Cell value={p.gp} onChange={(v) => setProduct(i, { gp: v })} />
                 <Cell value={p.units} onChange={(v) => setProduct(i, { units: v })} />

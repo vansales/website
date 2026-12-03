@@ -3,10 +3,18 @@ import Link from "next/link";
 import { resolveLang } from "@/lib/server-lang";
 import { localized } from "@/lib/i18n";
 
-export const metadata: Metadata = {
-  title: "Account & Data Deletion",
-  description: "How team members and companies request account and data deletion in Vansales, what is removed, and what the company keeps as the owner of its business data.",
+const META = {
+  en: { title: "Account & Data Deletion", description: "How team members and companies request account and data deletion in Vansales, what is removed, and what the company keeps as the owner of its business data." },
+  th: { title: "การลบบัญชีและข้อมูล", description: "วิธีที่ทีมงานและบริษัทขอลบบัญชีและข้อมูลใน Vansales ข้อมูลใดถูกลบ และข้อมูลใดที่บริษัทยังเก็บไว้ในฐานะเจ้าของข้อมูลธุรกิจ" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 

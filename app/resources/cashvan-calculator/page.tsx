@@ -1,10 +1,17 @@
 import type { Metadata } from "next";
 
-export const metadata: Metadata = {
-  title: "Cash van profit calculator",
-  description:
-    "A simple model to size a cash-van route — cost, profit per bill, and the visit funnel — so you know your break-even. Try it with your own numbers.",
+const META = {
+  en: { title: "Cash van profit calculator", description: "A simple model to size a cash-van route — cost, profit per bill, and the visit funnel — so you know your break-even. Try it with your own numbers." },
+  th: { title: "เครื่องคำนวณกำไรหน่วยรถขาย", description: "โมเดลง่ายๆ สำหรับวางหน่วยรถเงินสด ทั้งต้นทุน กำไรต่อบิล และกรวยการเข้าเยี่ยม เพื่อหาจุดคุ้มทุน ลองคำนวณด้วยตัวเลขของคุณเอง" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 
 import { Wallet, ShoppingBasket, Route, ArrowRight } from "lucide-react";
 import { resolveLang } from "@/lib/server-lang";

@@ -5,11 +5,18 @@ import { localized } from "@/lib/i18n";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
-export const metadata: Metadata = {
-  title: "Brand",
-  description:
-    "Vansales brand assets — download the official logo, and see our colours, typography and simple usage rules.",
+const META = {
+  en: { title: "Brand", description: "Vansales brand assets — download the official logo, and see our colours, typography and simple usage rules." },
+  th: { title: "แบรนด์", description: "ดาวน์โหลดโลโก้ Vansales อย่างเป็นทางการ พร้อมดูสี ตัวอักษร และหลักการใช้งานแบรนด์" },
 };
+
+export async function generateMetadata(): Promise<Metadata> {
+  const m = META[await resolveLang()];
+  return {
+    title: m.title,
+    description: m.description,
+  };
+}
 
 const BRAND_BLUE = "#1765B3";
 const INK = "#0A0A0B";
