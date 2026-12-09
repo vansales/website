@@ -4,8 +4,8 @@ excerpt: "Want yesterday's sales, the shops that stopped ordering or who is over
 date: 2026-12-09
 author: team
 tag: Feature
-cover: /marketing/vansales-for-claude-cover.jpg
-coverAlt: Illustration of a Vansales van driving along a city street, sending sales, chart and location data up to a glowing AI assistant orb in the sky
+cover: /marketing/vansales-for-claude-cover-v2.jpg
+coverAlt: "Vansales × Claude illustration: a sales rep with a tablet beside a shop and delivery van, with a chat screen linked to orders, stock, sales and route data"
 ---
 
 Every morning, sales managers tend to ask the same questions. How much did we sell yesterday? Which routes hit their target? Which shops have gone quiet? Who is past their payment due date? The answers are already in Vansales, but getting them means opening several reports, setting filters and comparing the numbers yourself.
