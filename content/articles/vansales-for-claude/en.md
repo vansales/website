@@ -1,6 +1,6 @@
 ---
-title: "Ask Claude About Your Sales: Introducing Vansales for Claude"
-excerpt: "Want yesterday's sales, the shops that stopped ordering or who is overdue on payment? No more opening report after report. Vansales for Claude lets you ask in plain language and get answers from your company's real data straight away. Here's what you can ask, how your data is protected and how to get started."
+title: "Ask Claude About Your Sales: Introducing the Vansales for Claude Plugin"
+excerpt: "Want yesterday's sales, the shops that stopped ordering or who is overdue on payment? No more opening report after report. The Vansales for Claude plugin lets you ask in plain language and get answers from your company's real data straight away. Here's what you can ask, how your data is protected and how to install it."
 date: 2026-12-09
 author: team
 tag: Feature
@@ -16,7 +16,7 @@ Every morning, sales managers tend to ask the same questions. How much did we se
 
 ## What is Vansales for Claude?
 
-Vansales for Claude is a connector between Vansales and Claude, the AI assistant made by Anthropic. Once connected, Claude can read your company's sales data in Vansales to answer your questions, and it never sees more than your own permissions in Vansales allow.
+Vansales for Claude is the Vansales plugin for Claude, the AI assistant made by Anthropic. You find it in the Claude Directory and install it in a few clicks, with no technical setup. Once it's installed and you've signed in with your Vansales account, Claude can read your company's sales data to answer your questions, and it never sees more than your own permissions in Vansales allow.
 
 In this first phase the connection is **read-only**. Claude cannot create, edit or delete anything in Vansales.
 
@@ -56,7 +56,7 @@ A good one to open each morning before the team meeting, instead of pulling numb
 - The number of questions per month depends on your company's plan.
 - Answers are written by Claude from the data Vansales provides. Before making an important decision, double-check against the reports in Vansales.
 
-## Getting started
+## Install and get started
 
 ### What you need
 1. Your company is on a Vansales plan that includes Vansales for Claude.
@@ -65,21 +65,21 @@ A good one to open each morning before the team meeting, instead of pulling numb
 4. You have a Claude account.
 
 ### For company administrators: turn on the service
-1. Sign in to Vansales and go to **Settings › System settings › Vansales for Claude**.
+1. Sign in to Vansales and go to **Settings › Add-ons › Vansales for Claude**.
 2. Read the service details, then accept the terms of use and the data processing agreement.
 3. Select **Enable**.
 4. Go to **Users & permissions › Roles** and add the "Connect Claude" permission to the roles that need it.
 
 Administrators get this permission automatically and can turn the service off at any time from the same page.
 
-### For users: connect to Claude
-1. In Claude, open the **Connectors** menu and search for "Vansales".
-2. Select **Connect** and sign in with your Vansales account.
-3. If you belong to more than one company, choose the one you want.
+### For users: install the plugin in Claude
+1. In Claude, open the **Plugins** menu and search for "Vansales".
+2. Select the **Vansales** plugin and install it.
+3. Sign in with your Vansales account. If you belong to more than one company, choose the one you want.
 4. Confirm that Claude may read your data.
 
-You can start asking questions straight away, and disconnect at any time from the Connectors menu in Claude.
+You can start asking questions straight away, and uninstall the plugin at any time from the Plugins menu in Claude.
 
 ## Need help?
 
-For questions about turning on the service or connecting, contact our team through the [Helpdesk](https://helpdesk.vansales.ai) or see the other options on our [Support](/support) page.
+For questions about turning on the service or installing the plugin, contact our team through the [Helpdesk](https://helpdesk.vansales.ai) or see the other options on our [Support](/support) page.
