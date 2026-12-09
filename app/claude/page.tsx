@@ -57,7 +57,7 @@ const STR = {
       { icon: "power", h: "Your admin decides", p: "Your administrator chooses which roles can use it and can switch it off at any time." },
       { icon: "key", h: "Signed in and checked", p: "Users sign in with their own Vansales account. Connections are encrypted and permissions are checked on every request." },
     ] as Trust[],
-    privacyLink: "Read the privacy policy for Vansales for Claude",
+    privacyLink: "Read the privacy policy for AI assistant integrations",
     setupTitle: "Get started in 2 steps",
     setupAdmin: "Step 1 · Your administrator",
     setupAdminP: "In Vansales, go to Settings › Add-ons › Vansales for Claude, accept the terms and select Enable. Then give the \"Connect Claude\" permission to the roles that need it.",
@@ -105,7 +105,7 @@ const STR = {
       { icon: "power", h: "ผู้ดูแลระบบเป็นผู้กำหนด", p: "ผู้ดูแลระบบของบริษัทเลือกได้ว่าบทบาทใดใช้งานได้ และปิดบริการได้ทุกเมื่อ" },
       { icon: "key", h: "เข้าสู่ระบบและตรวจสิทธิ์ทุกครั้ง", p: "ผู้ใช้เข้าสู่ระบบด้วยบัญชี Vansales ของตนเอง การเชื่อมต่อเข้ารหัส และตรวจสิทธิ์ทุกครั้งที่ดึงข้อมูล" },
     ] as Trust[],
-    privacyLink: "อ่านนโยบายความเป็นส่วนตัวสำหรับ Vansales for Claude",
+    privacyLink: "อ่านนโยบายความเป็นส่วนตัวสำหรับการเชื่อมต่อกับผู้ช่วย AI",
     setupTitle: "เริ่มใช้งานใน 2 ขั้น",
     setupAdmin: "ขั้นที่ 1 · ผู้ดูแลระบบของบริษัท",
     setupAdminP: "ใน Vansales ไปที่ ตั้งค่า › Add-ons › Vansales for Claude ยอมรับข้อตกลง แล้วเลือกเปิดใช้งาน จากนั้นเพิ่มสิทธิ์ \"เชื่อมต่อ Claude\" ให้บทบาทที่ต้องการ",
@@ -222,7 +222,7 @@ export default async function ClaudePluginPage() {
             );
           })}
         </div>
-        <Link href={localized("/claude/privacy", lang)} className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-primary underline underline-offset-2">
+        <Link href={localized("/privacy/ai-assistants", lang)} className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-primary underline underline-offset-2">
           {t.privacyLink} <ArrowRight className="h-4 w-4" aria-hidden />
         </Link>
 
