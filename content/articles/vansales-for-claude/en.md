@@ -12,6 +12,8 @@ Every morning, sales managers tend to ask the same questions. How much did we se
 
 **Vansales for Claude** shortens all of that to a single question. You ask Claude in plain language, for example "yesterday's sales by sales rep", and Claude pulls the answer from your company's Vansales data right away.
 
+![Example: asking for yesterday's sales by sales rep. The AI assistant answers with a bar chart of sales for four reps, plus the total and the change from the previous day](/marketing/vansales-for-claude-chat-en.jpg)
+
 ## What is Vansales for Claude?
 
 Vansales for Claude is a connector between Vansales and Claude, the AI assistant made by Anthropic. Once connected, Claude can read your company's sales data in Vansales to answer your questions, and it never sees more than your own permissions in Vansales allow.
