@@ -117,6 +117,9 @@ const STR = {
     cookiesH: "Cookies",
     cookiesP: "This website uses only one functional cookie. For full details, please see our",
     cookiesLink: "Cookie Policy",
+    aiH: "Connecting Vansales to AI assistants",
+    aiP: "If you connect Vansales to an AI assistant such as Claude, additional terms apply to that connection. Please see our",
+    aiLink: "Privacy Supplement for AI Assistant Connections",
     contactH: "Contact us",
     contactP: "For any privacy question, to exercise your rights, or to reach our data protection contact, please use our",
     contactCta: "contact form",
@@ -220,6 +223,9 @@ const STR = {
     cookiesH: "คุกกี้",
     cookiesP: "เว็บไซต์นี้ใช้คุกกี้เพื่อการใช้งานเพียงตัวเดียว ดูรายละเอียดทั้งหมดได้ที่",
     cookiesLink: "นโยบายคุกกี้",
+    aiH: "การเชื่อมต่อ Vansales กับผู้ช่วย AI",
+    aiP: "หากคุณเชื่อมต่อ Vansales กับผู้ช่วย AI เช่น Claude จะมีรายละเอียดเพิ่มเติมสำหรับการเชื่อมต่อนั้น ดูได้ที่",
+    aiLink: "ส่วนเพิ่มเติมสำหรับการเชื่อมต่อกับผู้ช่วย AI",
     contactH: "ติดต่อเรา",
     contactP: "หากมีคำถามเรื่องความเป็นส่วนตัว ต้องการใช้สิทธิของคุณ หรือต้องการติดต่อผู้ดูแลข้อมูลส่วนบุคคล โปรดติดต่อผ่าน",
     contactCta: "แบบฟอร์มติดต่อ",
@@ -260,6 +266,12 @@ export default async function PrivacyPolicyPage() {
         <p className="mt-3 leading-relaxed text-muted-foreground">
           {t.cookiesP}{" "}
           <Link href={localized("/cookie-policy", lang)} className="font-medium text-primary underline underline-offset-2">{t.cookiesLink}</Link>.
+        </p>
+
+        <h2 className="mt-10 text-xl font-semibold">{t.aiH}</h2>
+        <p className="mt-3 leading-relaxed text-muted-foreground">
+          {t.aiP}{" "}
+          <Link href={localized("/privacy/ai-assistants", lang)} className="font-medium text-primary underline underline-offset-2">{t.aiLink}</Link>.
         </p>
 
         <h2 className="mt-10 text-xl font-semibold">{t.contactH}</h2>

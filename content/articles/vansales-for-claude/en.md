@@ -45,6 +45,8 @@ Questions about quiet shops show the team which shops to visit first, before tho
 - **Your company decides.** Your administrator chooses which roles can use it and can turn the service off at any time. Once it's off, nobody can use it from that moment on.
 - **Checked every time.** Users sign in with their own Vansales account, every connection is encrypted, and permissions are checked every time data is requested.
 
+For details on how personal data is handled, see our [Privacy Supplement for AI Assistant Connections](/privacy/ai-assistants).
+
 ## Get started in 2 steps
 
 ### Step 1: your company administrator turns on the service
