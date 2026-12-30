@@ -24,7 +24,7 @@ const STR = {
   en: {
     eyebrow: "Legal",
     title: "Privacy Policy",
-    updated: "Version 2.0 · Last updated: 31 December 2026",
+    updated: "Version 2.1 · Last updated: 31 December 2026",
     intro:
       "This Privacy Policy explains how Vansales (“we”) collects, uses, shares and protects personal data — both through this website and through the Vansales service and mobile application. Please read it together with our Terms of Use.",
     sections: [
@@ -145,7 +145,7 @@ const STR = {
   th: {
     eyebrow: "ข้อกฎหมาย",
     title: "นโยบายความเป็นส่วนตัว",
-    updated: "เวอร์ชัน 2.0 · ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
+    updated: "เวอร์ชัน 2.1 · ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
     intro:
       "นโยบายนี้อธิบายว่า Vansales (“เรา”) เก็บรวบรวม ใช้ เปิดเผย และคุ้มครองข้อมูลส่วนบุคคลอย่างไร ทั้งผ่านเว็บไซต์นี้ และผ่านบริการและแอปพลิเคชัน Vansales โปรดอ่านนโยบายนี้ควบคู่กับข้อกำหนดการใช้งาน",
     sections: [

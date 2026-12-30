@@ -24,7 +24,7 @@ const STR = {
   en: {
     eyebrow: "Legal",
     title: "Terms of Use",
-    updated: "Version 2.0 · Last updated: 31 December 2026",
+    updated: "Version 2.1 · Last updated: 31 December 2026",
     intro:
       "These terms are a binding agreement between the party registering for the service and Vansales, effective when you accept them at registration or when you use the service.",
     sections: [
@@ -116,7 +116,7 @@ const STR = {
   th: {
     eyebrow: "ข้อกฎหมาย",
     title: "ข้อกำหนดการใช้งาน",
-    updated: "เวอร์ชัน 2.0 · ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
+    updated: "เวอร์ชัน 2.1 · ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
     intro:
       "ข้อกำหนดนี้เป็นข้อตกลงที่มีผลผูกพันระหว่างผู้สมัครใช้บริการกับ Vansales เมื่อกดยอมรับตอนสมัครหรือเมื่อใช้บริการ",
     sections: [
