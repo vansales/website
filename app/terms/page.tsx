@@ -24,9 +24,9 @@ const STR = {
   en: {
     eyebrow: "Legal",
     title: "Terms of Use",
-    updated: "Last updated: 21 June 2026",
+    updated: "Version 2.0 · Last updated: 31 December 2026",
     intro:
-      "These Terms of Use are a general summary of the rules for accessing the Vansales website and the Vansales service, provided for information only. The full, binding agreement for a paid subscription is the one you accept when you register for the service. If anything here differs from that registration agreement, the registration agreement prevails.",
+      "These terms are a binding agreement between the party registering for the service and Vansales, effective when you accept them at registration or when you use the service.",
     sections: [
       {
         h: "Acceptance of these terms",
@@ -56,7 +56,7 @@ const STR = {
       },
       {
         h: "Licence to use",
-        p: "When you subscribe, we grant you a non-exclusive, non-transferable right to use the Vansales software for your business for the duration of your subscription, subject to these terms and the registration agreement.",
+        p: "When you subscribe, we grant you a non-exclusive, non-transferable right to use the Vansales software for your business for the duration of your subscription, subject to these terms.",
       },
       {
         h: "Acceptable use",
@@ -71,19 +71,23 @@ const STR = {
       },
       {
         h: "Your data",
-        p: "You own the business data you put into the service. We handle personal data as described in our Privacy Policy and, where we process data on your behalf, under a Data Processing Agreement provided at registration.",
+        p: "You own the business data you put into the service. We handle personal data as described in our Privacy Policy and, where we process data on your behalf, we do so only on your instructions and to provide the service.",
       },
       {
         h: "Fees, subscription and renewal",
         ul: [
           "Pricing depends on the package you choose and your number of users, branches and features, and is shown to you before you subscribe or pay.",
-          "Paid subscriptions run for the agreed period and renew automatically unless cancelled, as set out in the registration agreement.",
+          "A paid subscription is valid for the period you have paid for. It does not renew and you are not charged automatically. To continue using the service, you must pay for the next period.",
           "Fees exclude taxes unless stated otherwise, and non-payment may lead to suspension of the service.",
         ],
       },
       {
+        h: "Payment and refunds",
+        p: "Once you have paid, you can use the service until the end of the period you paid for. Fees already paid are non-refundable except where the law requires.",
+      },
+      {
         h: "Termination and suspension",
-        p: "You may stop using a free service at any time. Paid subscriptions end at the close of the paid period unless otherwise agreed. We may suspend or terminate access if you breach these terms or the registration agreement. Fees already paid are non-refundable except where the law requires.",
+        p: "You may stop using a free service at any time. Paid subscriptions end at the close of the paid period unless otherwise agreed. We may suspend or terminate access if you breach these terms.",
       },
       {
         h: "Intellectual property",
@@ -112,9 +116,9 @@ const STR = {
   th: {
     eyebrow: "ข้อกฎหมาย",
     title: "ข้อกำหนดการใช้งาน",
-    updated: "ปรับปรุงล่าสุด: 21 มิถุนายน 2026",
+    updated: "เวอร์ชัน 2.0 · ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
     intro:
-      "ข้อกำหนดการใช้งานนี้เป็นสรุปกติกาโดยทั่วไปสำหรับการเข้าถึงเว็บไซต์ Vansales และบริการ Vansales จัดทำขึ้นเพื่อเป็นข้อมูลเบื้องต้นเท่านั้น ทั้งนี้ ข้อตกลงฉบับสมบูรณ์ที่มีผลผูกพันสำหรับการสมัครใช้บริการแบบเสียค่าบริการ คือฉบับที่คุณยอมรับตอนสมัครใช้งาน หากข้อความในหน้านี้ขัดกับข้อตกลงตอนสมัคร ให้ยึดข้อตกลงตอนสมัครเป็นหลัก",
+      "ข้อกำหนดนี้เป็นข้อตกลงที่มีผลผูกพันระหว่างผู้สมัครใช้บริการกับ Vansales เมื่อกดยอมรับตอนสมัครหรือเมื่อใช้บริการ",
     sections: [
       {
         h: "การยอมรับข้อกำหนด",
@@ -144,7 +148,7 @@ const STR = {
       },
       {
         h: "สิทธิการใช้งาน",
-        p: "เมื่อคุณสมัครใช้บริการ เราให้สิทธิคุณใช้ซอฟต์แวร์ Vansales แบบไม่ผูกขาด (ไม่ใช่แต่เพียงผู้เดียว) และไม่สามารถโอนสิทธิให้ผู้อื่นได้ เพื่อใช้ในธุรกิจของคุณตลอดระยะเวลาที่สมัคร ภายใต้ข้อกำหนดนี้และข้อตกลงตอนสมัคร",
+        p: "เมื่อคุณสมัครใช้บริการ เราให้สิทธิคุณใช้ซอฟต์แวร์ Vansales แบบไม่ผูกขาด (ไม่ใช่แต่เพียงผู้เดียว) และไม่สามารถโอนสิทธิให้ผู้อื่นได้ เพื่อใช้ในธุรกิจของคุณตลอดระยะเวลาที่สมัคร ภายใต้ข้อกำหนดนี้",
       },
       {
         h: "การใช้งานที่ยอมรับได้",
@@ -159,19 +163,23 @@ const STR = {
       },
       {
         h: "ข้อมูลของคุณ",
-        p: "คุณเป็นเจ้าของข้อมูลธุรกิจที่คุณใส่เข้ามาในบริการ เราจัดการข้อมูลส่วนบุคคลตามนโยบายความเป็นส่วนตัว และในกรณีที่เราประมวลผลข้อมูลแทนคุณ จะเป็นไปตามข้อตกลงการประมวลผลข้อมูล (DPA) ที่มอบให้ตอนสมัครใช้งาน",
+        p: "คุณเป็นเจ้าของข้อมูลธุรกิจที่คุณใส่เข้ามาในบริการ เราจัดการข้อมูลส่วนบุคคลตามนโยบายความเป็นส่วนตัว และในกรณีที่เราประมวลผลข้อมูลแทนคุณ เราจะประมวลผลตามคำสั่งของคุณและเพื่อให้บริการเท่านั้น",
       },
       {
         h: "ค่าบริการ การสมัคร และการต่ออายุ",
         ul: [
           "ค่าบริการขึ้นอยู่กับแพ็กเกจที่เลือก จำนวนผู้ใช้ สาขา และฟีเจอร์ โดยจะแจ้งให้ทราบก่อนสมัครหรือชำระเงิน",
-          "การสมัครแบบเสียค่าบริการมีกำหนดตามระยะที่ตกลง และต่ออายุอัตโนมัติเว้นแต่มีการยกเลิก ตามที่ระบุในข้อตกลงตอนสมัคร",
+          "การสมัครแบบเสียค่าบริการมีผลตามรอบที่ชำระ และไม่ต่ออายุหรือเรียกเก็บเงินโดยอัตโนมัติ หากต้องการใช้งานต่อ ต้องชำระค่าบริการรอบถัดไป",
           "ค่าบริการยังไม่รวมภาษีเว้นแต่ระบุไว้เป็นอย่างอื่น และการไม่ชำระเงินอาจทำให้บริการถูกระงับ",
         ],
       },
       {
+        h: "การชำระเงินและการคืนเงิน",
+        p: "เมื่อชำระเงินแล้ว สามารถใช้บริการได้จนครบรอบที่ชำระ ค่าบริการที่ชำระแล้วไม่สามารถขอคืนได้ เว้นแต่กฎหมายกำหนด",
+      },
+      {
         h: "การยุติและการระงับบริการ",
-        p: "คุณสามารถหยุดใช้บริการแบบไม่เสียค่าบริการได้ทุกเมื่อ ส่วนบริการแบบเสียค่าบริการจะสิ้นสุดเมื่อจบรอบที่ชำระไว้ เว้นแต่จะตกลงเป็นอย่างอื่น เราอาจระงับหรือยุติการเข้าถึงหากคุณฝ่าฝืนข้อกำหนดนี้หรือข้อตกลงตอนสมัคร ทั้งนี้ ค่าบริการที่ชำระแล้วจะไม่คืนให้เว้นแต่กฎหมายกำหนด",
+        p: "คุณสามารถหยุดใช้บริการแบบไม่เสียค่าบริการได้ทุกเมื่อ ส่วนบริการแบบเสียค่าบริการจะสิ้นสุดเมื่อจบรอบที่ชำระไว้ เว้นแต่จะตกลงเป็นอย่างอื่น เราอาจระงับหรือยุติการเข้าถึงหากคุณฝ่าฝืนข้อกำหนดนี้",
       },
       {
         h: "ทรัพย์สินทางปัญญา",
