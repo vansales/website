@@ -24,7 +24,7 @@ const STR = {
   en: {
     eyebrow: "Legal",
     title: "Terms of Use",
-    updated: "Version 2.0 · Last updated: 31 December 2026",
+    updated: "Version 2.1 · Last updated: 31 December 2026",
     intro:
       "These terms are a binding agreement between the party registering for the service and Vansales, effective when you accept them at registration or when you use the service.",
     sections: [
@@ -39,10 +39,19 @@ const STR = {
       {
         h: "Eligibility and accounts",
         ul: [
-          "You must be able to enter into a binding contract and must use the service for business purposes.",
+          "You must be able to enter into a binding contract.",
+          "Company accounts must be used for business purposes. Vansales member accounts may be used for personal or business purposes.",
           "You are responsible for the accuracy of the information you provide.",
           "You are responsible for keeping your login credentials confidential and for all activity that takes place under your account.",
           "You may add authorised users (System Users); you remain responsible for their use of the service.",
+        ],
+      },
+      {
+        h: "Vansales member accounts",
+        ul: [
+          "You must give accurate information and use your own mobile number.",
+          "A verified number can belong to only one member account.",
+          "Some services, such as using points or linking a shop, require a verified number.",
         ],
       },
       {
@@ -107,7 +116,7 @@ const STR = {
   th: {
     eyebrow: "ข้อกฎหมาย",
     title: "ข้อกำหนดการใช้งาน",
-    updated: "เวอร์ชัน 2.0 · ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
+    updated: "เวอร์ชัน 2.1 · ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
     intro:
       "ข้อกำหนดนี้เป็นข้อตกลงที่มีผลผูกพันระหว่างผู้สมัครใช้บริการกับ Vansales เมื่อกดยอมรับตอนสมัครหรือเมื่อใช้บริการ",
     sections: [
@@ -122,10 +131,19 @@ const STR = {
       {
         h: "คุณสมบัติผู้ใช้และบัญชี",
         ul: [
-          "คุณต้องสามารถทำสัญญาที่มีผลผูกพันได้ และต้องใช้บริการเพื่อวัตถุประสงค์ทางธุรกิจ",
+          "คุณต้องสามารถทำสัญญาที่มีผลผูกพันได้",
+          "บัญชีบริษัทต้องใช้เพื่อวัตถุประสงค์ทางธุรกิจ ส่วนบัญชีสมาชิก Vansales ใช้เพื่อการส่วนตัวหรือเพื่อธุรกิจได้",
           "คุณรับผิดชอบต่อความถูกต้องของข้อมูลที่ให้ไว้",
           "คุณรับผิดชอบในการรักษาข้อมูลเข้าสู่ระบบให้เป็นความลับ และรับผิดชอบต่อกิจกรรมทั้งหมดที่เกิดขึ้นภายใต้บัญชีของคุณ",
           "คุณสามารถเพิ่มผู้ใช้ที่ได้รับอนุญาต (System Users) ได้ โดยคุณยังคงรับผิดชอบต่อการใช้งานของผู้ใช้เหล่านั้น",
+        ],
+      },
+      {
+        h: "บัญชีสมาชิก Vansales",
+        ul: [
+          "คุณต้องให้ข้อมูลที่ถูกต้อง และใช้เบอร์โทรศัพท์มือถือของคุณเอง",
+          "เบอร์ที่ยืนยันแล้วใช้ได้กับบัญชีสมาชิกเดียวเท่านั้น",
+          "บริการบางอย่าง เช่น การใช้คะแนนหรือการเชื่อมร้านค้า ต้องยืนยันเบอร์โทรศัพท์ก่อน",
         ],
       },
       {

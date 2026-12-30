@@ -24,9 +24,9 @@ const STR = {
   en: {
     eyebrow: "Legal",
     title: "Account & Data Deletion",
-    updated: "Last updated: 31 July 2026",
+    updated: "Last updated: 31 December 2026",
     intro:
-      "Vansales is a business service (“Vansales”, “we”). A company subscribes to Vansales and creates user logins for its own team (for example, its salespeople and delivery staff). The company owns the account and all the business data in it — sales documents, customer lists, customer companies, orders, stock and routes — and is the controller of that data. Team members are users the company provisions; they use the app but do not own the account or its business data. Because of this, deletion works differently for a team member than for the company. This page explains both. Please read it together with our Privacy Policy.",
+      "Vansales is a business service (“Vansales”, “we”). A company subscribes to Vansales and creates user logins for its own team (for example, its salespeople and delivery staff). The company owns the account and all the business data in it — sales documents, customer lists, customer companies, orders, stock and routes — and is the controller of that data. Team members are users the company provisions; they use the app but do not own the account or its business data. Because of this, deletion works differently for a team member than for the company. This page explains both, and also how Vansales members can delete their member account. Please read it together with our Privacy Policy.",
     sections: [
       {
         h: "Who can delete what",
@@ -54,6 +54,11 @@ const STR = {
           "Delete the whole account and its data — sales documents, customer lists, customer companies and other business records are kept until the company instructs us to delete them. Only the company (account owner) can request this, by contacting Vansales. In addition, once the company stops using the service, we delete the account's data within 30 days — except for records and backups we are required to keep by law (see “What we keep, and for how long” below).",
         ],
         p2: "To protect the account, we verify that a full-deletion request comes from the account owner before we act on it, and we may ask for additional confirmation.",
+      },
+      {
+        h: "Vansales members — deleting your member account",
+        p: "Vansales members can request account deletion, whichever channel they signed up with (such as LINE), through our contact form, giving their member code. We will verify your identity before acting on the request, and will respond within the timeframe required by law (generally within 30 days). Once we have verified your identity and processed the request, the data in your account is deleted immediately and cannot be recovered.",
+        p2: "The “Vansales members” section of our Privacy Policy explains what is deleted from a member account and what may remain.",
       },
       {
         h: "What gets deleted",
@@ -94,9 +99,9 @@ const STR = {
   th: {
     eyebrow: "ข้อกฎหมาย",
     title: "การลบบัญชีและข้อมูล",
-    updated: "ปรับปรุงล่าสุด: 31 กรกฎาคม 2026",
+    updated: "ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
     intro:
-      "Vansales เป็นบริการสำหรับธุรกิจ (“Vansales” หรือ “เรา”) โดยบริษัทลูกค้าจะสมัครใช้บริการ Vansales แล้วสร้างบัญชีผู้ใช้ให้ทีมงานของตนเอง (เช่น พนักงานขาย, พนักงานจัดส่ง) บริษัทเป็นเจ้าของบัญชีและข้อมูลธุรกิจทั้งหมดในบัญชีนั้น — เอกสารการขาย รายชื่อลูกค้า บริษัทลูกค้า ออเดอร์ สต็อก และเส้นทาง — และเป็นผู้ควบคุมข้อมูลดังกล่าว ส่วนทีมงานคือผู้ใช้ที่บริษัทสร้างให้ ใช้งานแอปได้แต่ไม่ได้เป็นเจ้าของบัญชีหรือข้อมูลธุรกิจ ด้วยเหตุนี้ การลบข้อมูลของทีมงานจึงต่างจากการลบของบริษัท หน้านี้อธิบายทั้งสองกรณี โปรดอ่านควบคู่กับนโยบายความเป็นส่วนตัวของเรา",
+      "Vansales เป็นบริการสำหรับธุรกิจ (“Vansales” หรือ “เรา”) โดยบริษัทลูกค้าจะสมัครใช้บริการ Vansales แล้วสร้างบัญชีผู้ใช้ให้ทีมงานของตนเอง (เช่น พนักงานขาย, พนักงานจัดส่ง) บริษัทเป็นเจ้าของบัญชีและข้อมูลธุรกิจทั้งหมดในบัญชีนั้น — เอกสารการขาย รายชื่อลูกค้า บริษัทลูกค้า ออเดอร์ สต็อก และเส้นทาง — และเป็นผู้ควบคุมข้อมูลดังกล่าว ส่วนทีมงานคือผู้ใช้ที่บริษัทสร้างให้ ใช้งานแอปได้แต่ไม่ได้เป็นเจ้าของบัญชีหรือข้อมูลธุรกิจ ด้วยเหตุนี้ การลบข้อมูลของทีมงานจึงต่างจากการลบของบริษัท หน้านี้อธิบายทั้งสองกรณี รวมถึงวิธีลบบัญชีสำหรับสมาชิก Vansales โปรดอ่านควบคู่กับนโยบายความเป็นส่วนตัวของเรา",
     sections: [
       {
         h: "ใครลบอะไรได้บ้าง",
@@ -124,6 +129,11 @@ const STR = {
           "ลบทั้งบัญชีและข้อมูล — เอกสารการขาย รายชื่อลูกค้า บริษัทลูกค้า และข้อมูลธุรกิจอื่นๆ จะถูกเก็บไว้จนกว่าบริษัทจะแจ้งให้เราลบ โดยมีเพียงบริษัท (เจ้าของบัญชี) เท่านั้นที่ขอได้ ผ่านการติดต่อ Vansales นอกจากนี้ เมื่อบริษัทเลิกใช้บริการแล้ว ระบบจะดำเนินการลบข้อมูลของบัญชีออกภายใน 30 วัน ยกเว้นข้อมูลและสำเนาสำรอง (backup) ที่กฎหมายกำหนดให้ต้องเก็บ (ดูหัวข้อ “ข้อมูลที่เราเก็บไว้ และระยะเวลา” ด้านล่าง)",
         ],
         p2: "เพื่อปกป้องบัญชี เราจะตรวจสอบว่าคำขอลบทั้งบัญชีมาจากเจ้าของบัญชีจริงก่อนดำเนินการ และอาจขอการยืนยันเพิ่มเติม",
+      },
+      {
+        h: "สมาชิก Vansales — การลบบัญชีสมาชิก",
+        p: "สมาชิก Vansales ทุกช่องทางที่สมัคร (เช่น LINE) ขอลบบัญชีได้โดยติดต่อเราผ่านแบบฟอร์มติดต่อ พร้อมแจ้งรหัสสมาชิก เราจะยืนยันตัวตนก่อนดำเนินการ และตอบคำขอภายในกรอบเวลาที่กฎหมายกำหนด (โดยทั่วไปภายใน 30 วัน) เมื่อเรายืนยันตัวตนและดำเนินการแล้ว ข้อมูลในบัญชีจะถูกลบทันทีและกู้คืนไม่ได้",
+        p2: "ดูว่าข้อมูลใดในบัญชีสมาชิกจะถูกลบและข้อมูลใดอาจคงอยู่ ได้ที่หัวข้อ “สมาชิก Vansales” ในนโยบายความเป็นส่วนตัว",
       },
       {
         h: "ข้อมูลที่จะถูกลบ",
