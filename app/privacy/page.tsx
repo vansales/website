@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
-type Section = { h: string; p?: string; ul?: string[]; p2?: string };
+type Section = { h: string; p?: string; ul?: string[]; p2?: string; after?: string[] };
 
 const STR = {
   en: {
@@ -46,6 +46,24 @@ const STR = {
           "Usage & technical data: log data, device and browser information, and a language cookie, when you use the website or app.",
         ],
         p2: "We collect your tax registration number only to issue invoices and tax documents and to meet legal requirements. We do not collect payment-card details, and we do not collect special-category sensitive data such as health, religion or biometric data. If you choose not to provide the details needed to open an account or issue tax documents, we may be unable to provide the service.",
+      },
+      {
+        h: "Vansales members",
+        p: "When you sign up as a Vansales member, through any channel we offer (such as LINE), Vansales is the controller of your member account data. We collect:",
+        ul: [
+          "Information from the channel you use to sign up, with your permission. For LINE, this is your display name, profile picture and LINE user ID. We never receive your LINE password.",
+          "The name you edit and the mobile number you enter, and whether the number has been verified by SMS code. You may choose to verify it later.",
+          "Optional details you may add to your member profile: your email, date of birth, member type (individual or shop), and your shop name and shop type.",
+          "Your delivery address and delivery location, also optional, which you can pick on a map, set from your current location or type in yourself.",
+          "Your member code, your sign-up date, and the date you accepted the Terms of Use and this policy.",
+          "Access data, such as IP address, device type and time of last activity.",
+          "Notes made by Vansales staff in connection with looking after your account.",
+        ],
+        after: [
+          "We use this data to create and manage your member account, verify your identity, keep the service secure, provide support and send service-related notices. We use your delivery address and location for delivering goods and for grouping members by area. We send marketing messages only with your consent, which you can withdraw at any time.",
+          "We share only what is needed with our SMS provider, to send verification codes, and with the sign-in channel you use, such as LINE, to verify your account. When you open the map, the map provider can see your IP address and the area you view. A company that uses Vansales sees your member information only if you link your account to that company or hold loyalty points with it. Your address and date of birth are shown to a company only if you choose to share them with that company.",
+          "We keep this data for as long as you are a member. When your account is deleted, we remove your name, mobile number, email, date of birth, shop name, delivery address and location, linked sign-in details (such as LINE), IP address, device data and staff notes from the member account. What remains, such as your member code, sign-up date, member and shop type, points history and past company links, no longer identifies you in the member account. System logs and backups may remain for a limited period for security purposes. Data that a company keeps in its own records is that company’s responsibility.",
+        ],
       },
       {
         h: "Why we use your data, and our legal basis",
@@ -151,6 +169,24 @@ const STR = {
         p2: "เราเก็บเลขประจำตัวผู้เสียภาษีเฉพาะเพื่อออกใบแจ้งหนี้และเอกสารภาษี และปฏิบัติตามกฎหมายเท่านั้น ทั้งนี้เราไม่เก็บข้อมูลบัตรชำระเงิน และไม่เก็บข้อมูลอ่อนไหว (เช่น สุขภาพ ศาสนา หรือข้อมูลชีวภาพ) หากคุณเลือกไม่ให้ข้อมูลที่จำเป็นต่อการเปิดบัญชีหรือออกเอกสารภาษี เราอาจไม่สามารถให้บริการได้",
       },
       {
+        h: "สมาชิก Vansales",
+        p: "เมื่อคุณสมัครสมาชิก Vansales ไม่ว่าผ่านช่องทางใดที่เราเปิดให้บริการ (เช่น LINE) Vansales เป็นผู้ควบคุมข้อมูลของบัญชีสมาชิก และเราเก็บข้อมูลต่อไปนี้:",
+        ul: [
+          "ข้อมูลจากช่องทางที่คุณใช้สมัคร ตามที่คุณอนุญาต กรณี LINE ได้แก่ ชื่อที่แสดง รูปโปรไฟล์ และรหัสประจำตัวผู้ใช้ LINE เราไม่ได้รับรหัสผ่าน LINE ของคุณ",
+          "ชื่อที่คุณแก้ไข และเบอร์โทรศัพท์มือถือที่คุณระบุ พร้อมสถานะการยืนยันเบอร์ด้วยรหัสทาง SMS โดยคุณเลือกยืนยันภายหลังได้",
+          "ข้อมูลที่คุณเลือกกรอกเพิ่มในหน้าข้อมูลสมาชิก (ไม่บังคับ) ได้แก่ อีเมล วันเกิด ประเภทสมาชิก (ทั่วไปหรือร้านค้า) ชื่อร้าน และประเภทร้าน",
+          "ที่อยู่จัดส่งและพิกัดจัดส่ง (ไม่บังคับ) ซึ่งคุณเลือกจากแผนที่ ใช้ตำแหน่งปัจจุบัน หรือพิมพ์เองได้",
+          "รหัสสมาชิก วันที่สมัคร และวันที่คุณยอมรับข้อกำหนดการใช้งานและนโยบายฉบับนี้",
+          "ข้อมูลการเข้าใช้งาน เช่น หมายเลข IP ประเภทอุปกรณ์ และเวลาที่ใช้งานล่าสุด",
+          "บันทึกของเจ้าหน้าที่ Vansales ที่เกี่ยวข้องกับการดูแลบัญชีของคุณ",
+        ],
+        after: [
+          "เราใช้ข้อมูลนี้เพื่อสร้างและดูแลบัญชีสมาชิก ยืนยันตัวตน รักษาความปลอดภัยของบริการ ให้ความช่วยเหลือ และแจ้งเรื่องที่เกี่ยวข้องกับบริการ เราใช้ที่อยู่และพิกัดจัดส่งเพื่อใช้ในการจัดส่งสินค้า และเพื่อจัดกลุ่มสมาชิกตามพื้นที่ เราจะส่งข่าวสารการตลาดเฉพาะเมื่อคุณให้ความยินยอม ซึ่งคุณถอนได้ทุกเมื่อ",
+          "เราเปิดเผยข้อมูลเท่าที่จำเป็นแก่ผู้ให้บริการส่ง SMS เพื่อส่งรหัสยืนยัน และแก่ช่องทางที่คุณใช้เข้าสู่ระบบ เช่น LINE เพื่อยืนยันบัญชีของคุณ เมื่อคุณเปิดแผนที่ ผู้ให้บริการแผนที่จะเห็นหมายเลข IP และบริเวณที่คุณเปิดดู บริษัทที่ใช้ระบบ Vansales จะเห็นข้อมูลสมาชิกของคุณเฉพาะเมื่อคุณเชื่อมบัญชีกับบริษัทนั้น หรือมีคะแนนสะสมกับบริษัทนั้น ส่วนที่อยู่และวันเกิดจะเปิดเผยแก่บริษัทเฉพาะเมื่อคุณเลือกแบ่งปันกับบริษัทนั้น",
+          "เราเก็บข้อมูลนี้ไว้ตลอดระยะเวลาที่คุณเป็นสมาชิก เมื่อบัญชีถูกลบ เราจะลบชื่อ เบอร์โทรศัพท์ อีเมล วันเกิด ชื่อร้าน ที่อยู่และพิกัดจัดส่ง ข้อมูลการเข้าสู่ระบบที่ผูกไว้ (เช่น LINE) หมายเลข IP ข้อมูลอุปกรณ์ และบันทึกของเจ้าหน้าที่ออกจากบัญชีสมาชิก ข้อมูลที่เหลือ เช่น รหัสสมาชิก วันที่สมัคร ประเภทสมาชิกและประเภทร้าน ประวัติคะแนน และประวัติการเชื่อมกับบริษัท จะไม่ระบุตัวตนของคุณในบัญชีสมาชิก บันทึกทางเทคนิคของระบบและข้อมูลสำรองอาจคงอยู่ต่ออีกระยะหนึ่งเพื่อความปลอดภัย ส่วนข้อมูลที่บริษัทเก็บไว้ในระบบของตนเองเป็นความรับผิดชอบของบริษัทนั้น",
+        ],
+      },
+      {
         h: "วัตถุประสงค์และฐานทางกฎหมาย",
         p: "เราใช้ข้อมูลส่วนบุคคลตามวัตถุประสงค์ต่อไปนี้ โดยแต่ละข้อมีฐานทางกฎหมายตาม PDPA (และกฎหมายเทียบเท่าหากบังคับใช้):",
         ul: [
@@ -253,6 +289,7 @@ export default async function PrivacyPolicyPage() {
               </ul>
             )}
             {s.p2 && <p className="mt-3 leading-relaxed text-muted-foreground">{s.p2}</p>}
+            {s.after?.map((x) => <p key={x} className="mt-3 leading-relaxed text-muted-foreground">{x}</p>)}
           </div>
         ))}
 
