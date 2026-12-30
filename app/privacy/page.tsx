@@ -24,16 +24,16 @@ const STR = {
   en: {
     eyebrow: "Legal",
     title: "Privacy Policy",
-    updated: "Last updated: 21 June 2026",
+    updated: "Version 2.0 · Last updated: 31 December 2026",
     intro:
-      "This Privacy Policy explains how Vansales (“we”) collects, uses, shares and protects personal data — both through this website and through the Vansales service and mobile application. Please read it together with our Terms of Service and, for business customers, the Data Processing Agreement (DPA) provided when you register.",
+      "This Privacy Policy explains how Vansales (“we”) collects, uses, shares and protects personal data — both through this website and through the Vansales service and mobile application. Please read it together with our Terms of Use.",
     sections: [
       {
         h: "Our two roles (controller and processor)",
         p: "Depending on the data involved, Vansales acts in one of two roles under data-protection law:",
         ul: [
           "Controller — for this website and for the personal data of people who register and manage a Vansales account (such as the account owner and its users). We decide why and how this data is used, and this policy governs it.",
-          "Processor — for the business data a customer enters into the app (their shops, orders, and their own staff and customers). The customer is the controller of that data; we process it only on their instructions, under a Data Processing Agreement (DPA). See “Data we process for our customers” below.",
+          "Processor — for the business data a customer enters into the app (their shops, orders, and their own staff and customers). The customer is the controller of that data; we process it only on their instructions and to provide the service. See “Data we process for our customers” below.",
         ],
       },
       {
@@ -101,7 +101,7 @@ const STR = {
       },
       {
         h: "Data we process for our customers (processor role)",
-        p: "When a customer uses the Vansales app, they upload business data about their own shops, orders, staff and customers. For that data, the customer is the controller and Vansales is the processor: we process it only to provide the service, on the customer’s documented instructions, under a Data Processing Agreement signed at registration.",
+        p: "When a customer uses the Vansales app, they upload business data about their own shops, orders, staff and customers. For that data, the customer is the controller and Vansales is the processor: we process it only to provide the service, in line with the customer’s instructions and our Terms of Use.",
         p2: "If you are a data subject of one of our customers (for example, a shop contacted by a Vansales user), please direct your privacy requests to that customer, and we will support them as required.",
       },
       {
@@ -127,16 +127,16 @@ const STR = {
   th: {
     eyebrow: "ข้อกฎหมาย",
     title: "นโยบายความเป็นส่วนตัว",
-    updated: "ปรับปรุงล่าสุด: 21 มิถุนายน 2026",
+    updated: "เวอร์ชัน 2.0 · ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
     intro:
-      "นโยบายนี้อธิบายว่า Vansales (“เรา”) เก็บรวบรวม ใช้ เปิดเผย และคุ้มครองข้อมูลส่วนบุคคลอย่างไร ทั้งผ่านเว็บไซต์นี้ และผ่านบริการและแอปพลิเคชัน Vansales โปรดอ่านนโยบายนี้ควบคู่กับข้อตกลงการใช้บริการ และสำหรับลูกค้าธุรกิจ โปรดอ่านควบคู่กับข้อตกลงการประมวลผลข้อมูล (DPA) ที่มอบให้ตอนสมัครใช้งาน",
+      "นโยบายนี้อธิบายว่า Vansales (“เรา”) เก็บรวบรวม ใช้ เปิดเผย และคุ้มครองข้อมูลส่วนบุคคลอย่างไร ทั้งผ่านเว็บไซต์นี้ และผ่านบริการและแอปพลิเคชัน Vansales โปรดอ่านนโยบายนี้ควบคู่กับข้อกำหนดการใช้งาน",
     sections: [
       {
         h: "สองบทบาทของเรา (ผู้ควบคุม และ ผู้ประมวลผล)",
         p: "ขึ้นอยู่กับชนิดของข้อมูล Vansales จะทำหน้าที่อย่างใดอย่างหนึ่งในสองบทบาทตามกฎหมายคุ้มครองข้อมูล:",
         ul: [
           "ผู้ควบคุมข้อมูล (Controller) — สำหรับเว็บไซต์นี้ และสำหรับข้อมูลส่วนบุคคลของผู้ที่สมัครและดูแลบัญชี Vansales (เช่น เจ้าของบัญชีและผู้ใช้งาน) เราเป็นผู้กำหนดวัตถุประสงค์และวิธีการใช้ข้อมูล และนโยบายฉบับนี้เป็นผู้กำกับดูแล",
-          "ผู้ประมวลผลข้อมูล (Processor) — สำหรับข้อมูลธุรกิจที่ลูกค้าใส่เข้ามาในแอป (ร้านค้า ออเดอร์ พนักงานและลูกค้าของลูกค้าเอง) ลูกค้าคือผู้ควบคุมข้อมูลนั้น เราประมวลผลตามคำสั่งของลูกค้าภายใต้ข้อตกลงการประมวลผลข้อมูล (DPA) เท่านั้น ดูหัวข้อ “ข้อมูลที่เราประมวลผลแทนลูกค้า” ด้านล่าง",
+          "ผู้ประมวลผลข้อมูล (Processor) — สำหรับข้อมูลธุรกิจที่ลูกค้าใส่เข้ามาในแอป (ร้านค้า ออเดอร์ พนักงานและลูกค้าของลูกค้าเอง) ลูกค้าคือผู้ควบคุมข้อมูลนั้น เราประมวลผลตามคำสั่งของลูกค้าและเพื่อให้บริการเท่านั้น ดูหัวข้อ “ข้อมูลที่เราประมวลผลแทนลูกค้า” ด้านล่าง",
         ],
       },
       {
@@ -204,7 +204,7 @@ const STR = {
       },
       {
         h: "ข้อมูลที่เราประมวลผลแทนลูกค้า (บทบาทผู้ประมวลผล)",
-        p: "เมื่อลูกค้าใช้แอป Vansales ลูกค้าจะนำเข้าข้อมูลธุรกิจเกี่ยวกับร้านค้า ออเดอร์ พนักงานและลูกค้าของตนเอง สำหรับข้อมูลนั้นลูกค้าคือผู้ควบคุมข้อมูล และ Vansales เป็นผู้ประมวลผล โดยเราประมวลผลเพียงเพื่อให้บริการ ตามคำสั่งที่เป็นลายลักษณ์อักษรของลูกค้า ภายใต้ข้อตกลงการประมวลผลข้อมูลที่ลงนามตอนสมัครใช้งาน",
+        p: "เมื่อลูกค้าใช้แอป Vansales ลูกค้าจะนำเข้าข้อมูลธุรกิจเกี่ยวกับร้านค้า ออเดอร์ พนักงานและลูกค้าของตนเอง สำหรับข้อมูลนั้นลูกค้าคือผู้ควบคุมข้อมูล และ Vansales เป็นผู้ประมวลผล โดยเราประมวลผลเพียงเพื่อให้บริการ ตามคำสั่งของลูกค้าและข้อกำหนดการใช้งาน",
         p2: "หากคุณเป็นเจ้าของข้อมูลส่วนบุคคลของลูกค้าเรารายใดรายหนึ่ง (เช่น ร้านค้าที่ได้รับการติดต่อจากผู้ใช้ Vansales) โปรดส่งคำขอเรื่องความเป็นส่วนตัวไปยังลูกค้ารายนั้น และเราจะให้การสนับสนุนตามที่จำเป็น",
       },
       {
