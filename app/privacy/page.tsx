@@ -24,7 +24,7 @@ const STR = {
   en: {
     eyebrow: "Legal",
     title: "Privacy Policy",
-    updated: "Version 2.1 · Last updated: 31 December 2026",
+    updated: "Version 2.2 · Last updated: 31 December 2026",
     intro:
       "This Privacy Policy explains how Vansales (“we”) collects, uses, shares and protects personal data — both through this website and through the Vansales service and mobile application. Please read it together with our Terms of Use.",
     sections: [
@@ -60,7 +60,7 @@ const STR = {
           "Notes made by Vansales staff in connection with looking after your account.",
         ],
         after: [
-          "We use this data to create and manage your member account, verify your identity, keep the service secure, provide support and send service-related notices. We use your delivery address and location for delivering goods and for grouping members by area. We send marketing messages only with your consent, which you can withdraw at any time.",
+          "We use this data to create and manage your member account, verify your identity, keep the service secure, provide support and send service-related notices. We use your delivery address and location for delivering goods and for grouping members by area, and your date of birth for birthday privileges such as discounts and gifts. We send marketing messages only with your consent, which you can withdraw at any time.",
           "We share only what is needed with our SMS provider, to send verification codes, and with the sign-in channel you use, such as LINE, to verify your account. When you open the map, the map provider can see your IP address and the area you view. A company that uses Vansales sees your member information only if you link your account to that company or hold loyalty points with it. Your address and date of birth are shown to a company only if you choose to share them with that company.",
           "We keep this data for as long as you are a member. When your account is deleted, we remove your name, mobile number, email, date of birth, shop name, delivery address and location, linked sign-in details (such as LINE), IP address, device data and staff notes from the member account. What remains, such as your member code, sign-up date, member and shop type, points history and past company links, no longer identifies you in the member account. System logs and backups may remain for a limited period for security purposes. Data that a company keeps in its own records is that company’s responsibility.",
         ],
@@ -145,7 +145,7 @@ const STR = {
   th: {
     eyebrow: "ข้อกฎหมาย",
     title: "นโยบายความเป็นส่วนตัว",
-    updated: "เวอร์ชัน 2.1 · ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
+    updated: "เวอร์ชัน 2.2 · ปรับปรุงล่าสุด: 31 ธันวาคม 2026",
     intro:
       "นโยบายนี้อธิบายว่า Vansales (“เรา”) เก็บรวบรวม ใช้ เปิดเผย และคุ้มครองข้อมูลส่วนบุคคลอย่างไร ทั้งผ่านเว็บไซต์นี้ และผ่านบริการและแอปพลิเคชัน Vansales โปรดอ่านนโยบายนี้ควบคู่กับข้อกำหนดการใช้งาน",
     sections: [
@@ -181,7 +181,7 @@ const STR = {
           "บันทึกของเจ้าหน้าที่ Vansales ที่เกี่ยวข้องกับการดูแลบัญชีของคุณ",
         ],
         after: [
-          "เราใช้ข้อมูลนี้เพื่อสร้างและดูแลบัญชีสมาชิก ยืนยันตัวตน รักษาความปลอดภัยของบริการ ให้ความช่วยเหลือ และแจ้งเรื่องที่เกี่ยวข้องกับบริการ เราใช้ที่อยู่และพิกัดจัดส่งเพื่อใช้ในการจัดส่งสินค้า และเพื่อจัดกลุ่มสมาชิกตามพื้นที่ เราจะส่งข่าวสารการตลาดเฉพาะเมื่อคุณให้ความยินยอม ซึ่งคุณถอนได้ทุกเมื่อ",
+          "เราใช้ข้อมูลนี้เพื่อสร้างและดูแลบัญชีสมาชิก ยืนยันตัวตน รักษาความปลอดภัยของบริการ ให้ความช่วยเหลือ และแจ้งเรื่องที่เกี่ยวข้องกับบริการ เราใช้ที่อยู่และพิกัดจัดส่งเพื่อใช้ในการจัดส่งสินค้า และเพื่อจัดกลุ่มสมาชิกตามพื้นที่ ส่วนวันเกิดใช้เพื่อมอบสิทธิพิเศษวันเกิด เช่น ส่วนลดและของขวัญ เราจะส่งข่าวสารการตลาดเฉพาะเมื่อคุณให้ความยินยอม ซึ่งคุณถอนได้ทุกเมื่อ",
           "เราเปิดเผยข้อมูลเท่าที่จำเป็นแก่ผู้ให้บริการส่ง SMS เพื่อส่งรหัสยืนยัน และแก่ช่องทางที่คุณใช้เข้าสู่ระบบ เช่น LINE เพื่อยืนยันบัญชีของคุณ เมื่อคุณเปิดแผนที่ ผู้ให้บริการแผนที่จะเห็นหมายเลข IP และบริเวณที่คุณเปิดดู บริษัทที่ใช้ระบบ Vansales จะเห็นข้อมูลสมาชิกของคุณเฉพาะเมื่อคุณเชื่อมบัญชีกับบริษัทนั้น หรือมีคะแนนสะสมกับบริษัทนั้น ส่วนที่อยู่และวันเกิดจะเปิดเผยแก่บริษัทเฉพาะเมื่อคุณเลือกแบ่งปันกับบริษัทนั้น",
           "เราเก็บข้อมูลนี้ไว้ตลอดระยะเวลาที่คุณเป็นสมาชิก เมื่อบัญชีถูกลบ เราจะลบชื่อ เบอร์โทรศัพท์ อีเมล วันเกิด ชื่อร้าน ที่อยู่และพิกัดจัดส่ง ข้อมูลการเข้าสู่ระบบที่ผูกไว้ (เช่น LINE) หมายเลข IP ข้อมูลอุปกรณ์ และบันทึกของเจ้าหน้าที่ออกจากบัญชีสมาชิก ข้อมูลที่เหลือ เช่น รหัสสมาชิก วันที่สมัคร ประเภทสมาชิกและประเภทร้าน ประวัติคะแนน และประวัติการเชื่อมกับบริษัท จะไม่ระบุตัวตนของคุณในบัญชีสมาชิก บันทึกทางเทคนิคของระบบและข้อมูลสำรองอาจคงอยู่ต่ออีกระยะหนึ่งเพื่อความปลอดภัย ส่วนข้อมูลที่บริษัทเก็บไว้ในระบบของตนเองเป็นความรับผิดชอบของบริษัทนั้น",
         ],
