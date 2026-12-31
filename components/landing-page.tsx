@@ -4,10 +4,13 @@ import { useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { type Lang } from "@/lib/use-lang";
+import { HeaderLogo } from "@/components/header-logo";
+import { HeroFireworks } from "@/components/hero-fireworks";
 import { MobileNav } from "@/components/mobile-nav";
 import { DesktopNav } from "@/components/desktop-nav";
 import { LangSwitch } from "@/components/lang-switch";
 import { navItems } from "@/lib/nav";
+import { isNewYear, NEW_YEAR_BADGE } from "@/lib/new-year";
 import { localized } from "@/lib/i18n";
 import { SiteFooter } from "@/components/site-footer";
 import { ContactForm } from "@/components/contact-form";
@@ -694,7 +697,7 @@ function LandingPage({ initialLang }: { initialLang: Lang }) {
       <header className="sticky top-0 z-40 border-b border-white/15 bg-[#1763ad]/85 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
           <Link href={localized("/", lang)} aria-label="Vansales home" className="shrink-0">
-            <img src="/brand/vansales-wordmark-white.svg" alt="Vansales" className="h-10 w-auto" />
+            <HeaderLogo />
           </Link>
           <DesktopNav items={navItems(lang)} />
           <div className="flex items-center gap-3">
@@ -720,9 +723,14 @@ function LandingPage({ initialLang }: { initialLang: Lang }) {
           className="pointer-events-none absolute inset-0 -z-10 opacity-70 [mask-image:radial-gradient(ellipse_at_top,black,transparent_78%)]"
           style={{ backgroundImage: "radial-gradient(rgba(255,255,255,0.16) 1px, transparent 1px)", backgroundSize: "22px 22px" }}
         />
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 sm:px-6 lg:grid-cols-[1fr_1.1fr] lg:py-24">
+        {isNewYear() && <HeroFireworks />}
+        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 sm:px-6 lg:grid-cols-[1fr_1.1fr] lg:py-24">
           <div>
-            <Badge variant="soft" className="mb-5 rounded-full px-3 py-1 text-xs">{t.heroBadge}</Badge>
+            {isNewYear() ? (
+              <Badge variant="soft" className="mb-5 rounded-full bg-amber-300 px-4 py-1.5 text-sm font-bold text-[#0f3d6e]">{NEW_YEAR_BADGE}</Badge>
+            ) : (
+              <Badge variant="soft" className="mb-5 rounded-full px-3 py-1 text-xs">{t.heroBadge}</Badge>
+            )}
             <h1 className="text-[2.5rem] font-bold leading-[1.1] tracking-tight sm:text-[3.25rem]">
               {t1}<br />{t2} <span className="text-[#bfe0ff]">{t.heroHighlight}</span>
             </h1>

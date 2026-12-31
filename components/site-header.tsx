@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Button } from "@vansales/design-system";
 import { type Lang } from "@/lib/use-lang";
 import { localized } from "@/lib/i18n";
+import { HeaderLogo } from "@/components/header-logo";
 import { MobileNav } from "@/components/mobile-nav";
 import { DesktopNav } from "@/components/desktop-nav";
 import { LangSwitch } from "@/components/lang-switch";
@@ -37,7 +38,7 @@ export function SiteHeader({ lang }: { lang: Lang }) {
       <header className="sticky top-0 z-40 border-b border-white/15 bg-[#1763ad]/85 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
           <Link href={localized("/", lang)} aria-label="Vansales home" className="shrink-0">
-            <img src="/brand/vansales-wordmark-white.svg" alt="Vansales" className="h-10 w-auto" />
+            <HeaderLogo />
           </Link>
           <DesktopNav items={navItems(lang)} />
           <div className="flex items-center gap-3">
